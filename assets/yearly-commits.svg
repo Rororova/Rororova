@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="160" viewBox="0 0 390 160" role="img" aria-labelledby="title desc">
+  <title id="title">Year-to-date GitHub commits</title>
+  <desc id="desc">The total will appear after the first successful refresh.</desc>
+  <rect x="0.5" y="0.5" width="389" height="159" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="24" y="38" fill="#a5d6ff" font-size="17" font-weight="600">Year-to-date commits</text>
+    <text x="24" y="93" fill="#e6edf3" font-size="24" font-weight="600">Awaiting first refresh</text>
+    <text x="25" y="132" fill="#8b949e" font-size="13">Public and private contributions</text>
+  </g>
+</svg>

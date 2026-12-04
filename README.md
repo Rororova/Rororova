@@ -157,7 +157,7 @@ I started with apps and web tools. Then the projects started asking for browser 
 
 <p align="center">
   <a href="https://github.com/Rororova">
-    <img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rororova&amp;theme=github_dark" alt="GitHub stats: stars, commits, pull requests, issues, and repositories contributed to" />
+    <img width="390" src="./assets/yearly-commits.svg" alt="Year-to-date GitHub commits across public and private repositories" />
   </a>
   <a href="https://github.com/Rororova?tab=repositories">
     <img width="390" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rororova&amp;theme=github_dark" alt="Most used languages across public repositories" />
@@ -176,7 +176,7 @@ I started with apps and web tools. Then the projects started asking for browser 
   </a>
 </p>
 
-<sub>Public GitHub activity and language mix by repository. Stats refresh through their providers. Powered by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">Summary Cards</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a>.</sub>
+<sub>The commit total refreshes daily and includes public and private contributions. Other cards are powered by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">Summary Cards</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">Streak Stats</a>.</sub>
 
 <br>
 
